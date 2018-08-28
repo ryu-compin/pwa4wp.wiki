@@ -1,1 +1,1 @@
-Welcome to the pwa4wp wiki!
+Welcome to the PWA for WordPress (pwa4wp) wiki!
