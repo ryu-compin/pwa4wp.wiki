@@ -6,6 +6,9 @@ When you set "Defer PWA install" mode and PWA installation event is activated by
 And after, PWA4WP calls function "pwa4wp_open_install".
 To use your own PWA installation button, make the function named "pwa4wp_open_install" and use the variable "pwa4wp_installevent" to activate PWA installarion ( Add to Home Screen ).
 
+Even you can stop installation popup showing by this setting.
+Then just set to "Defer PWA install" and do nothing.
+
 ### Sample
 ***
 
