@@ -11,7 +11,7 @@ To use your own PWA installation button, make the function named "pwa4wp_open_in
 
 >I'll make sample soon, please wait. 
 
-
+***
 ### Reference
 Google Developer<br>
 [https://developers.google.com/web/fundamentals/app-install-banners/](https://developers.google.com/web/fundamentals/app-install-banners/)
