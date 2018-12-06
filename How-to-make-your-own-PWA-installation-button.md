@@ -6,7 +6,6 @@ When you set "Defer PWA install" mode and PWA installation event is activated by
 To use your own PWA installation button, use this variable.
 
 sample
-
 ***
 
-> 
+>I'll make sample soon, please wait. 
