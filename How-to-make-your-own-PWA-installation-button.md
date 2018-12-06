@@ -1,4 +1,3 @@
-# How to make your own PWA installation button
 ***To make this, you need very advanced skill.***
 
 PWA for WordPress (PWA4WP) can defer PWA installarion by "Defer PWA installation" setting.
