@@ -12,9 +12,7 @@ sample
 >I'll make sample soon, please wait. 
 
 
-
-reference
-
+reference<br>
 Google Developer
 
 [https://developers.google.com/web/fundamentals/app-install-banners/](https://developers.google.com/web/fundamentals/app-install-banners/)
