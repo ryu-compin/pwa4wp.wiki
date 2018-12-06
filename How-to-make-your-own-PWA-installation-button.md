@@ -9,8 +9,9 @@ To use your own PWA installation button, make the function named "pwa4wp_open_in
 Even you can stop installation popup showing by this setting.<br>
 Then just set to "Defer PWA install" and do nothing.<br>
 
-### Sample
 ***
+### Sample
+
 
 >I'll make sample soon, please wait. 
 
