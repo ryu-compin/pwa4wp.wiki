@@ -12,14 +12,16 @@ Then just set to "Defer PWA install" and do nothing.<br>
 ***
 ### Sample
 #### HTML/CSS
-Make a button only be shown when "Add to home scree" is active.
-`<div id="pwainstall">`
-`    <button id="pwainstall_button" class="square_btn">Add to Home Screen</button>`
-`</div>`
+Make a button only be shown when "Add to home scree" is active.<br>
+`<div id="pwainstall">`<br>
+`    <button id="pwainstall_button" class="square_btn">Add to Home Screen</button>`<br>
+`</div>`<br>
 
-`#pwainstall {`
-`    display: none;`
-`}`
+`#pwainstall {`<br>
+`    display: none;`<br>
+`}`<br>
+
+#### javascript
 
 
 >I'll make sample soon, please wait. 
