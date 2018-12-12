@@ -50,10 +50,12 @@ document.getElementById("pwainstall_button").addEventListener("click",function()
 });
 ```
 
-<script src="https://gist.github.com/ryu-compin/f2eea606f6a3db7fe9681cf7695e3c08.js"></script>
-
 ***
 ### Reference
 Google Developer<br>
 [https://developers.google.com/web/fundamentals/app-install-banners/](https://developers.google.com/web/fundamentals/app-install-banners/)
+
+gist of this sample<br>
+[https://gist.github.com/ryu-compin/f2eea606f6a3db7fe9681cf7695e3c08](https://gist.github.com/ryu-compin/f2eea606f6a3db7fe9681cf7695e3c08)
+
 
