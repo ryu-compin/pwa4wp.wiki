@@ -50,6 +50,8 @@ document.getElementById("pwainstall_button").addEventListener("click",function()
 });
 ```
 
+<script src="https://gist.github.com/ryu-compin/f2eea606f6a3db7fe9681cf7695e3c08.js"></script>
+
 ***
 ### Reference
 Google Developer<br>
