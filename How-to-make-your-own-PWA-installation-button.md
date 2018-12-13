@@ -2,9 +2,9 @@
 
 PWA for WordPress (PWA4WP) can defer PWA installarion by "Defer PWA installation" setting.
 
-In Japanese, read this blog entry.
-**日本語での説明はこちらのブログエントリをご覧ください。**
-[https://www.compin.jp/wp/2018/12/pwa-for-wordpress-update-112/](https://www.compin.jp/wp/2018/12/pwa-for-wordpress-update-112/)
+In Japanese, read this blog entry.<br>
+**日本語での説明はこちらのブログエントリをご覧ください。**<br>
+[https://www.compin.jp/wp/2018/12/pwa-for-wordpress-update-112/](https://www.compin.jp/wp/2018/12/pwa-for-wordpress-update-112/)<br>
 
 When you set "Defer PWA install" mode and PWA installation event is activated by browser, PWA4WP cancels this installation and saves this event object into the global variable "pwa4wp_installevent".<br>
 And after, PWA4WP calls function "pwa4wp_open_install".<br>
