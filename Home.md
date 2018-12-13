@@ -8,4 +8,5 @@ You can download stable version from WordPress official site.<br>
 日本語での解説はこちらのブログに書いています。<br>
 [https://www.compin.jp/wp/](https://www.compin.jp/wp/)<br>
 <br>
-New version of 
+Dec.6.2018 New version of PWA4WP 1.1.2 released.<br>
+
